@@ -31,6 +31,8 @@ function chunk(array, size = 1) {
 
   while (index < length) {
     result[resIndex] = slice(array, index, (index += size))
+    // Fix: Updating resIndex so it goes through every result properly.
+    resIndex++
   }
   return result
 }
