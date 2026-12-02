@@ -92,6 +92,8 @@ describe('toNumber', () => {
       expect(Object.is(toNumber(0), 0)).to.equal(true)
       expect(Object.is(toNumber(-0), -0)).to.equal(true)
       expect(Object.is(toNumber('-0'), -0)).to.equal(true)
+      expect(Object.is(toNumber(new Number(0)), 0)).to.equal(true)
+      expect(Object.is(toNumber(new Number(-0)), -0)).to.equal(true)
     })
 
     it('should preserve special and extreme numeric values', () => {

@@ -6,7 +6,8 @@
   "type": "module",
   "scripts": {
     "test": "mocha \"test/**/*.test.js\"",
-    "coverage": "c8 --all --include='src/**/*.js' --exclude='src/.internal/**' --reporter=text --reporter=lcov npm test"
+    "coverage": "c8 --all --include='src/**/*.js' --exclude='src/.internal/**' --reporter=text --reporter=lcov npm test",
+    "coverage:selected": "c8 --all --include='src/{chunk,every,filter,get,isEmpty,keys,reduce,toNumber,toString,words}.js' --exclude='src/.internal/**' --reporter=text --reporter=lcov --reports-dir=coverage-selected npm test"
   },
   "author": "",
   "license": "MIT",
